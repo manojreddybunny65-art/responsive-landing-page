@@ -1,0 +1,386 @@
+
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #222;
+}
+
+/* Heading styling */
+h1 {
+    color: #2563eb;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+    color: #555;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white;
+}
+
+/* Logo */
+.logo {
+    color: #2563eb;
+    font-size: 28px;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Link Styling */
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    min-height: 550px;
+    gap: 40px;
+}
+
+/* Hero Content */
+.hero-content {
+    flex: 1;
+}
+
+/* Hero Heading */
+.hero-content h1 {
+    font-size: 48px;
+    text-align: left;
+    line-height: 1.2;
+    margin-top: 0;
+    color: #222;
+}
+
+/* Highlight Heading */
+.hero-content h1 span {
+    display: block;
+    color: #2563eb;
+}
+
+/* Hero Paragraph */
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: left;
+    margin: 20px 0;
+    color: #555;
+}
+
+/* Buttons Container */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Secondary Button */
+.btn-secondary {
+    border: 2px solid #2563eb;
+    color: #2563eb;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Hero Image */
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 550px;
+    display: block;
+    border-radius: 15px;
+}
+
+/* Button Hover */
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secondary:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 60px;
+    background-color: white;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+/* Services Section */
+.services {
+    padding: 80px 60px;
+    text-align: center;
+    background-color: #f5f7fa;
+}
+
+.services h2 {
+    font-size: 36px;
+    color: #2563eb;
+}
+
+.services-intro {
+    font-size: 17px;
+    margin: 20px 0 40px;
+}
+
+.service-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.service-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.service-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.service-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+}
+
+.contact h2 {
+    font-size: 36px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+}
+
+/* Footer */
+.footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.footer p {
+    color: #dbeafe;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablet Screens */
+@media screen and (max-width: 768px) {
+
+    /* Navigation */
+    .navbar {
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Hero Section */
+    .hero {
+        flex-direction: column;
+        padding: 50px 25px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .hero-content p {
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+    /* About Section */
+    .about {
+        flex-direction: column;
+        padding: 50px 25px;
+    }
+
+    .about-content {
+        text-align: center;
+    }
+
+    .about-content p {
+        text-align: center;
+    }
+
+    /* Services */
+    .service-container {
+        flex-direction: column;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+    .services {
+        padding: 50px 25px;
+    }
+
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 480px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .about-content h2,
+    .services h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons a {
+        width: 180px;
+        text-align: center;
+    }
+
+    .service-card {
+        padding: 25px 15px;
+    }
+
+}
